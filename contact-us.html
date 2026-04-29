@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactanos</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+   <header>
+        <h1>Sistema de Encuestas sobre IA en Programación</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="survey.html">Crear encuesta</a>
+            <a href="contact-us.html">Contáctanos</a>
+        </nav>
+   </header> 
+
+    <main>
+          <section>
+                <h2>Contáctanos</h2>
+                <p>Si tienes alguna pregunta, sugerencia o deseas colaborar con nosotros, no dudes en contactarnos a través del siguiente formulario:</p>
+                <form>
+<article>
+    <label for="nombre">Nombre completo *</label>
+    <input type="text" id="nombre" name="nombre" required>
+</article>
+
+<article>
+    <label for="email">Correo electrónico *</label>
+    <input type="email" id="email" name="email" required>
+</article>
+
+<article>
+    <h3>¿Con qué frecuencia usas IA para programar?</h3>
+
+    <input type="radio" id="freq1" name="frecuencia" value="diario">
+    <label for="freq1">Diariamente</label>
+
+    <input type="radio" id="freq2" name="frecuencia" value="semanal">
+    <label for="freq2">Semanalmente</label>
+
+    <input type="radio" id="freq3" name="frecuencia" value="nunca">
+    <label for="freq3">Nunca</label>
+</article>
+
+<article>
+    <h3>¿Qué temas te interesan?</h3>
+
+    <input type="checkbox" id="ia" name="temas" value="ia">
+    <label for="ia">Inteligencia Artificial</label>
+
+    <input type="checkbox" id="web" name="temas" value="web">
+    <label for="web">Desarrollo Web</label>
+
+    <input type="checkbox" id="datos" name="temas" value="datos">
+    <label for="datos">Ciencia de Datos</label>
+</article>
+
+<article>
+    <label for="experiencia">¿Cuántos años llevas programando?</label>
+    <select id="experiencia" name="experiencia">
+        <option value="">Selecciona una opción</option>
+        <option value="menos1">Menos de 1 año</option>
+        <option value="1a3">Entre 1 y 3 años</option>
+        <option value="3a5">Entre 3 y 5 años</option>
+        <option value="mas5">Más de 5 años</option>
+    </select>
+</article>
+
+<article>
+    <label for="mensaje">¿Tienes algún comentario o sugerencia?</label>
+    <textarea id="mensaje" name="mensaje" rows="5" cols="40"></textarea>
+</article>
+            </section>
+    </main>
+</body>
+</html>
